@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1a" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6" />
+
+  <!-- Animated Background Elements (kept behind text) -->
+  <g opacity="0.75">
+    <!-- Pulsing Radar Rings on Right -->
+    <circle cx="980" cy="150" r="110" fill="url(#radarGlow)" />
+    <circle cx="980" cy="150" r="45" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.35">
+      <animate attributeName="r" values="35;95;35" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="150" r="80" fill="none" stroke="#818cf8" stroke-width="1" stroke-dasharray="6 6" opacity="0.4">
+      <animateTransform attributeName="transform" type="rotate" from="0 980 150" to="360 980 150" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="150" r="115" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3 9" opacity="0.3">
+      <animateTransform attributeName="transform" type="rotate" from="360 980 150" to="0 980 150" dur="24s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated Telemetry Flow Lines -->
+    <path d="M 0 245 Q 300 210 600 245 T 1200 245" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.3">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 265 Q 350 285 700 255 T 1200 265" fill="none" stroke="#34d399" stroke-width="1.2" stroke-dasharray="5 10" opacity="0.25">
+      <animate attributeName="stroke-dashoffset" from="0" to="60" dur="4s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Floating Shield / Node Dots -->
+    <circle cx="140" cy="60" r="3" fill="#38bdf8" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="75" r="3.5" fill="#34d399" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="840" cy="230" r="2.5" fill="#818cf8" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Accent Bar -->
+  <rect x="64" y="82" width="6" height="136" rx="3" fill="url(#accentGrad)" />
+
+  <!-- Foreground Title & Subtitle (always on top, unobstructed) -->
+  <g>
+    <text x="92" y="132" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Threat Detection &amp; Management
+    </text>
+    <text x="92" y="172" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for SIEM, XDR/EDR &amp; Detection-as-Code
+    </text>
+    <text x="92" y="206" font-family="Consolas, Monaco, monospace" font-size="14" font-weight="600" fill="#38bdf8">
+      [ Cloud SIEM  •  eBPF Runtime  •  Network IDS  •  SOAR  •  Threat Hunting ]
+    </text>
+  </g>
+</svg>
