@@ -78,94 +78,94 @@ The global SIEM market is estimated at **$6.7B–$12.1B in 2026** (growing at ~1
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally scalable, cost-effective open-source log aggregation system widely paired with LogQL alerting rules for lightweight cloud threat detection.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation and monitoring framework enabling security teams to query endpoint state and detect compromises across fleets.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform providing endpoint threat detection, file integrity monitoring (FIM), log analysis, and active incident response.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern, collaborative open-source behavior detection engine and IPS that analyzes logs to block aggressive IPs and shares crowdsourced threat intelligence.
 
-- **[Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)** [![GitHub stars](https://img.shields.io/github/stars/redcanaryco/atomic-red-team?style=social&color=white)](https://github.com/redcanaryco/atomic-red-team/stargazers)  
+- **[Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)** [![GitHub_Stars](https://img.shields.io/github/stars/redcanaryco/atomic-red-team?style=social&color=white)](https://github.com/redcanaryco/atomic-red-team/stargazers)  
   Library of simple, focused tests mapped to MITRE ATT&CK for validating threat detection rules against real-world adversary techniques.
 
-- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub_Stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
   Open-source Kubernetes security posture and runtime threat detection aligned with NSA/CISA and MITRE ATT&CK frameworks.
 
-- **[Sigma](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic, open-source signature format for SIEM systems enabling detection engineers to write vendor-agnostic rules convertible to Splunk, Elastic, Sentinel, and Loki.
 
-- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Open-source cyber threat intelligence platform for enriching SIEM/XDR detections with structured STIX 2.1 threat actor and IOC intelligence.
 
-- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub_Stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   Pattern-matching swiss knife for malware researchers and detection engineers to identify and classify malware samples via custom rules.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF graduated cloud-native runtime security and threat detection engine using eBPF to alert on anomalous Linux kernel syscalls and Kubernetes activity.
 
-- **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+- **[Zeek](https://github.com/zeek/zeek)** [![GitHub_Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Powerful open-source network analysis framework converting raw packet streams into structured, high-context transaction logs for threat hunting.
 
-- **[Graylog (Open Security Log Management)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog (Open Security Log Management)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Centralized open-source log management and SIEM core offering real-time stream processing, correlation pipelines, and security alerting.
 
-- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance open-source Network IDS, IPS, and Network Security Monitoring (NSM) engine inspecting live traffic for signatures and protocol anomalies.
 
-- **[MISP](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Open-source threat intelligence and sharing platform for storing, correlating, and distributing indicators of compromise (IOCs) across SIEMs and SOCs.
 
-- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   eBPF-based security observability and runtime enforcement tool capable of detecting and blocking malicious process execution, network sockets, and file access in real time.
 
-- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
+- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub_Stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
   Established, multi-platform open-source Host-based Intrusion Detection System (HIDS) performing log analysis, rootkit detection, and real-time alerting.
 
-- **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
+- **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub_Stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
   Free and open platform for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Wazuh, and Kibana.
 
-- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
   Open-source Linux runtime security and forensics tool powered by eBPF to trace system events and detect container or host behavioral threats.
 
-- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, digital forensics, and continuous threat hunting platform using VQL for rapid fleet-wide detection and response.
 
-- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable, open-source Security Incident Response Platform (SIRP) designed for SOC teams to triage alerts, collaborate on cases, and run Cortex analyzers.
 
-- **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
+- **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** [![GitHub_Stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
   Rapidly hunts and detects threats inside Windows Event Logs using Sigma rules and built-in forensic logic.
 
-- **[Snort (Snort 3)](https://github.com/snort3/snort3)** [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
+- **[Snort (Snort 3)](https://github.com/snort3/snort3)** [![GitHub_Stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
   Classic open-source network intrusion prevention and detection system utilizing rule-driven packet inspection to detect exploits and malware traffic.
 
-- **[Elastic Security (Open Detection Rules)](https://github.com/elastic/detection-rules)** [![GitHub stars](https://img.shields.io/github/stars/elastic/detection-rules?style=social&color=white)](https://github.com/elastic/detection-rules/stargazers)  
+- **[Elastic Security (Open Detection Rules)](https://github.com/elastic/detection-rules)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/detection-rules?style=social&color=white)](https://github.com/elastic/detection-rules/stargazers)  
   Open repository of thousands of community-maintained SIEM detection rules and threat-hunting queries mapped directly to MITRE ATT&CK.
 
-- **[StreamAlert](https://github.com/airbnb/streamalert)** [![GitHub stars](https://img.shields.io/github/stars/airbnb/streamalert?style=social&color=white)](https://github.com/airbnb/streamalert/stargazers)  
+- **[StreamAlert](https://github.com/airbnb/streamalert)** [![GitHub_Stars](https://img.shields.io/github/stars/airbnb/streamalert?style=social&color=white)](https://github.com/airbnb/streamalert/stargazers)  
   Serverless, real-time open-source data analysis framework developed at Airbnb for ingesting logs and running Python-based threat detection rules at scale.
 
-- **[Malcolm](https://github.com/cisagov/Malcolm)** [![GitHub stars](https://img.shields.io/github/stars/cisagov/Malcolm?style=social&color=white)](https://github.com/cisagov/Malcolm/stargazers)  
+- **[Malcolm](https://github.com/cisagov/Malcolm)** [![GitHub_Stars](https://img.shields.io/github/stars/cisagov/Malcolm?style=social&color=white)](https://github.com/cisagov/Malcolm/stargazers)  
   Powerful, easily deployable network traffic analysis tool suite (developed by CISA) for full packet capture, Zeek logs, and Suricata alerts.
 
-- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   Open-source Security Orchestration, Automation, and Response (SOAR) platform enabling visual drag-and-drop alert enrichment and automated containment playbooks.
 
-- **[Matano](https://github.com/matanolabs/matano)** [![GitHub stars](https://img.shields.io/github/stars/matanolabs/matano?style=social&color=white)](https://github.com/matanolabs/matano/stargazers)  
+- **[Matano](https://github.com/matanolabs/matano)** [![GitHub_Stars](https://img.shields.io/github/stars/matanolabs/matano?style=social&color=white)](https://github.com/matanolabs/matano/stargazers)  
   Open-source cloud-native security lake and detection-as-code platform on AWS using Apache Iceberg and Python rules for high-scale log threat detection.
 
-- **[ElastAlert 2](https://github.com/jertel/elastalert2)** [![GitHub stars](https://img.shields.io/github/stars/jertel/elastalert2?style=social&color=white)](https://github.com/jertel/elastalert2/stargazers)  
+- **[ElastAlert 2](https://github.com/jertel/elastalert2)** [![GitHub_Stars](https://img.shields.io/github/stars/jertel/elastalert2?style=social&color=white)](https://github.com/jertel/elastalert2/stargazers)  
   Easy & flexible alerting framework for Elasticsearch and OpenSearch to detect anomalies, spikes, and threat patterns in near real time.
 
-- **[Zircolite](https://github.com/wagga40/Zircolite)** [![GitHub stars](https://img.shields.io/github/stars/wagga40/Zircolite?style=social&color=white)](https://github.com/wagga40/Zircolite/stargazers)  
+- **[Zircolite](https://github.com/wagga40/Zircolite)** [![GitHub_Stars](https://img.shields.io/github/stars/wagga40/Zircolite?style=social&color=white)](https://github.com/wagga40/Zircolite/stargazers)  
   Standalone, fast Python-based Sigma detection tool scanning EVTX, JSON, and auditd logs without a full SIEM.
 
-- **[OpenSearch (Security Analytics)](https://github.com/opensearch-project/security-analytics)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
+- **[OpenSearch (Security Analytics)](https://github.com/opensearch-project/security-analytics)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
   Open-source SIEM and security analytics plugin built into OpenSearch featuring native Sigma rule support, threat intelligence feeds, and alert findings.
 
 **🧩 Frameworks for building custom systems**: Combine **Wazuh + osquery** (endpoint XDR & FIM), **Falco + Tetragon** (eBPF cloud/Kubernetes runtime detection), **Suricata + Zeek** (network intrusion & traffic logs), **OpenSearch Security Analytics + Sigma** (SIEM & detection-as-code), and **TheHive + Shuffle** (incident response & SOAR) for a complete open-source Threat Detection & Management stack.
